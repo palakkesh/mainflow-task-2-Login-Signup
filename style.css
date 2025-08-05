@@ -1,0 +1,5 @@
+body { font-family: sans-serif; background: #eee; }
+form { max-width: 300px; margin: 60px auto; background: #fff; padding: 20px; border-radius: 6px; }
+input,button { width:90%; padding:8px; margin:7px 0; border-radius:3px; }
+button { background: #4287f5; color:white; border:none; }
+a { color:#4287f5; }
